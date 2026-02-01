@@ -1,3 +1,50 @@
+.container { max-width: 1100px; margin: 0 auto; padding: 0 16px; }
+.topbar { position: sticky; top: 0; background: #0b1220; z-index: 50; }
+.nav { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 0; }
+.brand { font-weight: 800; letter-spacing: .2px; color: #fff; }
+.links { display: flex; gap: 14px; flex-wrap: wrap; }
+.links a { color: rgba(255,255,255,.85); text-decoration: none; font-weight: 600; }
+.links a:hover { color: #fff; }
+
+.hero { padding: 64px 0; background: linear-gradient(180deg, #0b1220 0%, #101b32 100%); color: #fff; }
+.hero-grid { display: grid; grid-template-columns: 1.3fr .9fr; gap: 22px; align-items: start; }
+.lead { font-size: 1.08rem; opacity: .9; max-width: 60ch; }
+.hero-actions { display: flex; gap: 12px; flex-wrap: wrap; margin: 18px 0 10px; }
+
+.btn { display: inline-block; padding: 10px 14px; border-radius: 10px; text-decoration: none; font-weight: 800; background: #ffffff; color: #0b1220; }
+.btn:hover { transform: translateY(-1px); }
+.btn-outline { background: transparent; border: 1px solid rgba(255,255,255,.35); color: #fff; }
+.full { width: 100%; text-align: center; }
+
+.card { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12); border-radius: 16px; padding: 18px; }
+.trust { margin-top: 14px; display: grid; gap: 8px; }
+.trust-item { opacity: .92; }
+
+.section { padding: 56px 0; }
+.section.alt { background: #f5f7fb; }
+.section h2 { margin: 0 0 10px; }
+.sub { margin: 0 0 18px; opacity: .85; }
+
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.service, .work, .review { background: #fff; border: 1px solid rgba(20,30,60,.10); border-radius: 14px; padding: 16px; }
+.review p { margin-top: 0; }
+
+.mini { display: grid; gap: 10px; margin: 10px 0; }
+.mini-row { display: flex; justify-content: space-between; gap: 10px; }
+.small { font-size: .9rem; opacity: .75; }
+
+.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.form { background: #fff; border: 1px solid rgba(20,30,60,.10); border-radius: 14px; padding: 16px; }
+.form label { display: grid; gap: 6px; font-weight: 700; margin-bottom: 10px; }
+.form input, .form textarea { width: 100%; padding: 10px; border-radius: 10px; border: 1px solid rgba(20,30,60,.18); }
+
+.footer { padding: 26px 0; background: #0b1220; color: rgba(255,255,255,.85); }
+
+@media (max-width: 900px) {
+  .hero-grid, .contact-grid { grid-template-columns: 1fr; }
+  .grid { grid-template-columns: 1fr; }
+  .links { display: none; } /* optional: hides links on small screens */
+}
 body {
   margin: 0;
   font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
